@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-11-30T05:30:11Z",
+    "generated_at": "2026-12-01T05:30:11Z",
     "model_name": "Model 3 (Sweeper)",
     "model_version": "v3.0.17",
     "windows": [
@@ -19,9 +19,9 @@
         "use_fallback": false,
         "n_windows": null,
         "baseline_thresholds": {
-          "LOW": 0.8998136318752166,
-          "MEDIUM": 0.8538391864251496,
-          "HIGH": 0.6791557777711457
+          "LOW": 0.8968186846436742,
+          "MEDIUM": 0.8440413098586007,
+          "HIGH": 0.677724751243025
         },
         "tpm_delta_model_path": "tpm_delta_model.pkl"
       },
@@ -30,9 +30,9 @@
         "use_fallback": false,
         "n_windows": null,
         "baseline_thresholds": {
-          "LOW": 0.9942457717016864,
-          "MEDIUM": 0.9749306103916221,
-          "HIGH": 0.9959907696564333
+          "LOW": 0.9949845042360494,
+          "MEDIUM": 0.976353132159097,
+          "HIGH": 0.9966250654312474
         },
         "tpm_delta_model_path": "tpm_delta_model.pkl"
       },
@@ -42,17 +42,17 @@
         "n_windows": null,
         "baseline_thresholds": {
           "LOW": 0.95,
-          "MEDIUM": 0.9973420421115675,
-          "HIGH": 0.999145398689298
+          "MEDIUM": 0.9974479052894275,
+          "HIGH": 0.9991479729699092
         },
         "tpm_delta_model_path": "tpm_delta_model.pkl"
       }
     },
     "date_range": {
       "start": "2026-03-10",
-      "end": "2026-11-26"
+      "end": "2026-11-27"
     },
-    "n_days_verified": 262
+    "n_days_verified": 263
   },
   "summary": {
     "M_plus": {
