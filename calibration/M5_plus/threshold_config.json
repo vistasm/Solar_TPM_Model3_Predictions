@@ -3,9 +3,9 @@
   "use_fallback": false,
   "n_windows": null,
   "baseline_thresholds": {
-    "LOW": 0.9949845042360494,
-    "MEDIUM": 0.976353132159097,
-    "HIGH": 0.9966250654312474
+    "LOW": 0.994806255837186,
+    "MEDIUM": 0.9811128083415233,
+    "HIGH": 0.9966003759426528
   },
   "tpm_delta_model_path": "tpm_delta_model.pkl"
 }
