@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-31T05:30:13Z",
+    "generated_at": "2027-01-01T05:30:12Z",
     "model_name": "Model 3 (Sweeper)",
     "model_version": "v3.0.17",
     "windows": [
@@ -19,9 +19,9 @@
         "use_fallback": false,
         "n_windows": null,
         "baseline_thresholds": {
-          "LOW": 0.8968186846436742,
-          "MEDIUM": 0.8440413098586007,
-          "HIGH": 0.677724751243025
+          "LOW": 0.8967357582775326,
+          "MEDIUM": 0.8441459768642593,
+          "HIGH": 0.680963530225024
         },
         "tpm_delta_model_path": "tpm_delta_model.pkl"
       },
@@ -30,9 +30,9 @@
         "use_fallback": false,
         "n_windows": null,
         "baseline_thresholds": {
-          "LOW": 0.9949845042360494,
-          "MEDIUM": 0.976353132159097,
-          "HIGH": 0.9966250654312474
+          "LOW": 0.994806255837186,
+          "MEDIUM": 0.9811128083415233,
+          "HIGH": 0.9966003759426528
         },
         "tpm_delta_model_path": "tpm_delta_model.pkl"
       },
@@ -42,17 +42,17 @@
         "n_windows": null,
         "baseline_thresholds": {
           "LOW": 0.95,
-          "MEDIUM": 0.9974479052894275,
-          "HIGH": 0.9991479729699092
+          "MEDIUM": 0.997506101684558,
+          "HIGH": 0.9991755562137066
         },
         "tpm_delta_model_path": "tpm_delta_model.pkl"
       }
     },
     "date_range": {
       "start": "2026-03-10",
-      "end": "2026-12-27"
+      "end": "2026-12-28"
     },
-    "n_days_verified": 290
+    "n_days_verified": 291
   },
   "summary": {
     "M_plus": {
@@ -90,7 +90,7 @@
           "hits": 0,
           "false_alarms": 0,
           "misses": 0,
-          "true_negatives": 3
+          "true_negatives": 4
         },
         "metrics": {
           "precision": 0,
@@ -101,7 +101,7 @@
           "alert_rate": 0.0
         },
         "totals": {
-          "n_predictions": 3,
+          "n_predictions": 4,
           "n_events": 0,
           "base_rate": 0.0
         }
@@ -111,7 +111,7 @@
           "hits": 0,
           "false_alarms": 0,
           "misses": 0,
-          "true_negatives": 3
+          "true_negatives": 4
         },
         "metrics": {
           "precision": 0,
@@ -122,7 +122,7 @@
           "alert_rate": 0.0
         },
         "totals": {
-          "n_predictions": 3,
+          "n_predictions": 4,
           "n_events": 0,
           "base_rate": 0.0
         }
@@ -132,7 +132,7 @@
           "hits": 0,
           "false_alarms": 0,
           "misses": 0,
-          "true_negatives": 3
+          "true_negatives": 4
         },
         "metrics": {
           "precision": 0,
@@ -143,7 +143,7 @@
           "alert_rate": 0.0
         },
         "totals": {
-          "n_predictions": 3,
+          "n_predictions": 4,
           "n_events": 0,
           "base_rate": 0.0
         }
